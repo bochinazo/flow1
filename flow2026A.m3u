@@ -1,6 +1,6 @@
 ﻿#EXTM3U x-tvg-url= "https://open-epg.com/files/argentina.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz"
 #EXTINF:-1 tvg-chno="9" tvg-id="Canal.America.TV.(Argentina).ar" tvg-name="AMERICA 2" group-title="Aire" radio="false" catchup="vod",AMERICA 2 
-http://tutele.lat:8080/live/Armando12/Armando12/494.m3u
+http://buenatv.org:80/live/Aitor.Mun24/Aitor2024M/712703.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="Canal.Telefé.(Argentina).ar" tvg-name="TELEFE" tvg-logo="https://telecentro.com.ar/img/cm/channels/telefe@2x.png" group-title="Aire" radio="false" catchup="vod",TELEFE
 http://tutele.lat:8080/live/Armando12/Armando12/492.m3u
 #EXTINF:-1 tvg-chno="11" tvg-id="Canal.Televisión.Pública.(Argentina).ar" tvg-logo="https://telecentro.com.ar/img/cm/channels/Canalsiete-256.png" tvg-name="CANAL 7" group-title="Aire" radio="false" catchup="vod",CANAL 7
@@ -61,8 +61,11 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__32.2URBANATEVE
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-GENTV.png" group-title="Variedades",GEN TV 
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__15.4GENTV_____
-#EXTINF:-1 tvg-id="SomosAmba.ar" tvg-name="IN" tvg-logo="http://www.radiosargentina.com.ar/png/VI-2GCHU.png" group-title="Variedades",SOMOS 
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIUNIVIS.png" group-title="Variedades",Univision LA - 34.1TV - CABA TV Cable - CD Cd Aut Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__34.1UNIVISIONL
 
+#EXTINF:-1 tvg-id="SomosAmba.ar" tvg-name="IN" tvg-logo="http://www.radiosargentina.com.ar/png/VI-2GCHU.png" group-title="Variedades",SOMOS LP
+https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA_____CSOMOSLAPAM
 #EXTINF:-1 tvg-id="ViajarTV.ar" tvg-chno="40" tvg-logo="http://www.radiosargentina.com.ar/png/VIVIAJAR.png",group-title="Variedades",VIAJAR TV
 
 #EXTINF:-1 tvg-id="[CHATV].Chacra.TV.uy" tvg-logo="https://digitaltv.prensariozone.com/wp-content/uploads/2021/05/Chacra_TV_logo.jpg" group-title="Variedades", CHACRA TV
@@ -350,7 +353,7 @@ http://neonqptan.top:8080/2261789409828/c606860cb583/71053
 #EXTINF:-1 tvg-id="KANAL.D.DRAMA..uy" tvg-name="Kanal D Drama" tvg-logo="https://telecentro.com.ar/img/cm/channels/kanal%20D%20128.png" group-title="Entretenimiento",KANAL D DRAMA
 
 #EXTINF:-1 tvg-chno="22" tvg-id="ENCUENTRO.uy" tvg-name="ENCUENTRO" group-title="Cultural" tvg-logo="https://telecentro.com.ar/img/cm/channels/encuentro@2x.png" radio="false" catchup="vod",ENCUENTRO
-http://138.59.227.20:8000/play/a05s/index.m3u8
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD___35_35TVD_____
 #EXTINF:-1 tvg-id="Canal.Animal.Planet.(Argentina).ar" tvg-name="Animal Planet   HD" tvg-logo="https://i.ibb.co/JqYBgn5/lgit878888.png" group-title="Cultural",Animal Planet  
 http://neonqptan.top:8080/2261789409828/c606860cb583/52477
 #EXTINF:-1 tvg-id="Discovery.ar" tvg-name="Discovery Channel " tvg-logo="https://telecentro.com.ar/img/cm/channels/discovery@2x.png" group-title="Cultural",Discovery Channel 
@@ -444,11 +447,11 @@ http://tutele.lat:8080/live/Armando12/Armando12/451029.ts
 #EXTINF:-1 tvg-chno="554" tvg-id="730" tvg-name="TV 5" tvg-logo="https://telecentro.com.ar/img/cm/channels/tv5monde@2x.png" group-title="Internacional" radio="false" catchup="vod",TV 5
 http://tutele.lat:8080/live/Armando12/Armando12/282716.ts
 #EXTINF:-1 tvg-chno="556" tvg-id="TeleSUR.ar" tvg-name="TELESUR" group-title="Internacional" radio="false" catchup="vod",TELESUR
-http://tutele.lat:8080/live/Armando12/Armando12/252977.ts
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__25.4TELESUR___
 #EXTINF:-1 tvg-chno="558" tvg-id="BbcWorldNews.ar" tvg-name="BBC WORLD" group-title="Internacional" radio="false" catchup="vod",BBC WORLD
 http://tutele.lat:8080/live/Armando12/Armando12/293675.ts
 #EXTINF:-1 tvg-chno="559" tvg-id="693" tvg-name="FOX NEWS" tvg-logo="https://banner2.cleanpng.com/20180918/sxx/kisspng-logo-font-brand-product-line-5ba15efe6c46c5.7863516315373022704435.jpg" group-title="Internacional" radio="false" catchup="vod",FOX NEWS
-http://tutele.lat:8080/live/Armando12/Armando12/20705.ts
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFOXLIVENOW
 #EXTINF:-1 tvg-chno="560" tvg-id="AlJazeera.English.net" tvg-name="AL JAZEERA" group-title="Internacional"tvg-logo="https://www.ecured.cu/images/c/cc/AlJazeera.jpg" radio="false" catchup="vod",AL JAZEERA
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-chno="561" tvg-id="688" tvg-name="EURONEWS" group-title="Internacional" radio="false" catchup="vod",tvg-logo="https://www.aimglobalmedia.com/wp-content/uploads/2025/02/Euronews-2.png", EURONEWS
@@ -472,7 +475,7 @@ http://149.102.252.163:80/801553/nV6hkU/71998.ts
 #EXTINF:-1 tvg-id="Canal.SNT.(Paraguay).ar" tvg-name="PY: SNT HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/77/SNT_2013.png/revision/latest/scale-to-width-down/1000?cb=20220908172855&path-prefix=es" group-title="Internacional",SNT 
 http://31.43.191.142:8080/3351780994609/e4283413b5f8/18802
 #EXTINF:-1 tvg-chno="CanalOrbe21.a" tvg-id="668" tvg-name="CANAL ORBE 21" tvg-logo="https://cdn.mitvstatic.com/channels/ar_canal-orbe-21_m.png" group-title="Religion" radio="false" catchup="vod",CANAL ORBE 21
-https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__21.2LRL456ORBE
 #EXTINF:-1 tvg-chno="426" tvg-id="Canal.EWTN.en.EspaÃ±ol.ar" tvg-name="EWTN" group-title="Religion" radio="false" catchup="vod",EWTN
 http://tutele.lat:8080/live/Armando12/Armando12/282871.m3u
 #EXTINF:-1 tvg-chno="424" tvg-id="963" tvg-name="CANAL SANTA MARÍA" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2020/10/Canal-5-Santa-Maria-TV-en-vivo-Online.png" group-title="Religion" radio="false" catchup="vod",CANAL SANTA MARÍA
