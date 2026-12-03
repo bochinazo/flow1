@@ -354,7 +354,7 @@ http://daleplay.vip:8080/live/Taboadak0998/KleverT0876/609368.m3u
 #EXTINF:-1 tvg-id="KANAL.D.DRAMA..uy" tvg-name="Kanal D Drama" tvg-logo="https://telecentro.com.ar/img/cm/channels/kanal%20D%20128.png" group-title="Entretenimiento",KANAL D DRAMA
 http://daleplay.vip:8080/live/Taboadak0998/KleverT0876/360895.m3u
 #EXTINF:-1 tvg-chno="22" tvg-id="ENCUENTRO.uy" tvg-name="ENCUENTRO" group-title="Cultural" tvg-logo="https://telecentro.com.ar/img/cm/channels/encuentro@2x.png" radio="false" catchup="vod",ENCUENTRO
-http://138.59.227.20:8000/play/a05s/index.m3u8
+https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1621779.ts
 #EXTINF:-1 tvg-id="Canal.Animal.Planet.(Argentina).ar" tvg-name="Animal Planet   HD" tvg-logo="https://i.ibb.co/JqYBgn5/lgit878888.png" group-title="Cultural",Animal Planet  
 http://neonqptan.top:8080/2261789409828/c606860cb583/52477
 #EXTINF:-1 tvg-id="Discovery.ar" tvg-name="Discovery Channel " tvg-logo="https://telecentro.com.ar/img/cm/channels/discovery@2x.png" group-title="Cultural",Discovery Channel 
@@ -421,8 +421,8 @@ http://daleplay.vip:8080/live/Taboadak0998/KleverT0876/609069.m3u
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CCANALDELAM
 #EXTINF:-1 channel-id="5d14fd1a252d35decbc4080c" tvg-id="5d14fd1a252d35decbc4080c" tvg-chno="4780" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/5d14fd1a252d35decbc4080c/colorLogoPNG_1758324914960.png" group-title="Musical",MTV Biggest Pop
 https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
-#EXTINF:-1 channel-id="5d3609cd6a6c78d7672f2a81" tvg-id="5d3609cd6a6c78d7672f2a81" tvg-chno="4790" tvg-name="MTV Flow Latino" tvg-logo="https://images.pluto.tv/channels/5d3609cd6a6c78d7672f2a81/colorLogoPNG_1731834717093.png" group-title="Musical",MTV Latino
-https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+#EXTINF:-1 channel-id="5d3609cd6a6c78d7672f2a81" tvg-id="5d3609cd6a6c78d7672f2a81" tvg-chno="4790" tvg-name="MTV Flow Latino" tvg-logo="https://images.pluto.tv/channels/5d3609cd6a6c78d7672f2a81/colorLogoPNG_1731834717093.png" group-title="Musical",MTV español
+https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1718510.ts
 #EXTINF:-1 tvg-id="Canal.MTV.(Argentina).ar" tvg-chno="2140" tvg-name="MTV Pluto TV" tvg-logo="https://images.pluto.tv/channels/5ca672f515a62078d2ec0ad2/colorLogoPNG.png" group-title="Musical",MTV
 http://vivaelbetis.neospaxy.top:8080/2541773393843/f2d0a2797591/5712
 #EXTINF:-1 channel-id="5d14fdb8ca91eedee1633117" tvg-id="5d14fdb8ca91eedee1633117" tvg-chno="4770" tvg-name="MTV Spankin' New" tvg-logo="https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png" group-title="Musical",MTV Spankin 
@@ -478,7 +478,7 @@ http://31.43.191.142:8080/3351780994609/e4283413b5f8/18802
 #EXTINF:-1 tvg-chno="CanalOrbe21.a" tvg-id="668" tvg-name="CANAL ORBE 21" tvg-logo="https://cdn.mitvstatic.com/channels/ar_canal-orbe-21_m.png" group-title="Religion" radio="false" catchup="vod",CANAL ORBE 21
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__21.2LRL456ORBE
 #EXTINF:-1 tvg-chno="426" tvg-id="Canal.EWTN.en.EspaÃ±ol.ar" tvg-name="EWTN" group-title="Religion" radio="false" catchup="vod",EWTN
-http://tutele.lat:8080/live/Armando12/Armando12/282871.m3u
+https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/792804.ts
 #EXTINF:-1 tvg-chno="424" tvg-id="963" tvg-name="CANAL SANTA MARÍA" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2020/10/Canal-5-Santa-Maria-TV-en-vivo-Online.png" group-title="Religion" radio="false" catchup="vod",CANAL SANTA MARÍA
 https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cristiana TV | ES" tvg-logo="https://www.m3u.cl/logo/196_Cristiana_TV.png" group-title="Religion",Cristiana TV 
