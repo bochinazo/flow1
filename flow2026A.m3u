@@ -4,7 +4,7 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="Canal.Telefé.(Argentina).ar" tvg-name="TELEFE" tvg-logo="https://telecentro.com.ar/img/cm/channels/telefe@2x.png" group-title="Aire" radio="false" catchup="vod",TELEFE
 http://181.224.255.210:8001/play/a0q5
 #EXTINF:-1 tvg-chno="11" tvg-id="Canal.Televisión.Pública.(Argentina).ar" tvg-logo="https://telecentro.com.ar/img/cm/channels/Canalsiete-256.png" tvg-name="CANAL 7" group-title="Aire" radio="false" catchup="vod",CANAL 7
-http://tutele.lat:8080/live/Armando12/Armando12/441563.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/81265.m3u
 #EXTINF:-1 tvg-chno="12" tvg-id="Canal.13.de.Argentina.(El.Trece).ar" tvg-name="EL TRECE" group-title="Aire" radio="false" catchup="vod",EL TRECE
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-chno="13" tvg-id="ElNueve.ar" tvg-name="EL NUEVE" group-title="Aire" tvg-logo="https://telecentro.com.ar/img/cm/channels/elnuevehd@2x.png" radio="false" catchup="vod",EL NUEVE
@@ -12,13 +12,13 @@ http://daleplaytv.vip/live/9C00D37FA7E3/D37FA7E39C00/81272.m3u
 #EXTINF:-1 tvg-chno="21" tvg-id="NetTV.ar" tvg-name="NET TV" group-title="Aire" tvg-logo="https://telecentro.com.ar/img/cm/channels/nettv@2x.png" radio="false" catchup="vod",NET TV
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="14" tvg-id="[TODONOT].TODO.NOTICIAS.uy" tvg-name="TN" tvg-logo="https://telecentro.com.ar/img/cm/channels/tn@2x.png" group-title="Noticias" radio="false" catchup="vod",TN
-http://tutele.lat:8080/live/Armando12/Armando12/522.ts
+http://daleplaytv.vip/live/9C00D37FA7E3/D37FA7E39C00/81324.m3u
 #EXTINF:-1 tvg-chno="15" tvg-id="A24.HD.uy" tvg-name="A24" tvg-logo="https://telecentro.com.ar/img/cm/channels/a24new@2x.png" group-title="Noticias" radio="false" catchup="vod",A24
 http://planettvweb.com:8091/FabioG/German167/11865
 #EXTINF:-1 tvg-chno="16" tvg-id="[C5NARG].C5N.uy" tvg-name="C5N" group-title="Noticias" radio="false" catchup="vod",C5N
 http://planettvweb.com:8091/FabioG/German167/11863
 #EXTINF:-1 tvg-chno="17" tvg-id="[CRON].Cronica.TV.uy" tvg-name="CRONICA" tvg-logo="https://telecentro.com.ar/img/cm/channels/cronica@2x.png" group-title="Noticias" radio="false" catchup="vod",CRONICA
-https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1241577.ts
+http://planettvweb.com:8091/FabioG/German167/11894
 #EXTINF:-1 tvg-chno="18" tvg-id="26.TV.HD..uy" tvg-name="26 TV" group-title="Noticias" radio="false" catchup="vod" tvg-logo="https://telecentro.com.ar/img/cm/channels/canal%2026%20128.png",26 TV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__26.1CANAL26___
 #EXTINF:-1 tvg-chno="19" tvg-id="LA.NACION.HD.uy" tvg-name="LA NACION" group-title="Noticias" radio="false" catchup="vod" tvg-logo="https://telecentro.com.ar/img/cm/channels/lanacionmas.png",LA NACION +
@@ -32,7 +32,7 @@ https://unlimited1-saopaulo.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="24" tvg-id="Ar12.ar" tvg-name="AR12" tvg-logo="https://telecentro.com.ar/img/cm/channels/AR12@2x.png" group-title="Noticias" radio="false" catchup="vod",AR 12
 https://www.youtube.com/@Argentina12ok/live
 #EXTINF:-1 tvg-chno="23" tvg-id="CnnenEspañol.ar" tvg-name="CNN EN ESPAÑOL" group-title="Noticias" radio="false" catchup="vod",CNN EN ESPAÑOL
-https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/3920.ts
+http://planettvweb.com:8091/FabioG/German167/11815
 #EXTINF:-1 tvg-chno="552" tvg-id="Bloomberg.ar" tvg-name="BLOOMBERG" group-title="Noticias" radio="false" catchup="vod",BLOOMBERG
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CBLOOMBERG_
 #EXTINF:-1 tvg-chno="20" tvg-id="MAGAZINE.HD.uy" tvg-name="CIUDAD MAGAZINE" group-title="Variedades" radio="false" catchup="vod" tvg-logo="https://telecentro.com.ar/img/cm/channels/ciudadmagazine@2x.png",CIUDAD MAGAZINE
@@ -50,7 +50,7 @@ https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-CARAS.png" group-title="Variedades",CARAS TV 
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBCARASTV___
 #EXTINF:-1 tvg-id="HolaTV.ar" tvg-name="HOLA TV HD" tvg-logo="https://i.imgur.com/a6ZDo3q.jpg" group-title="Variedades",HOLA TV 
-http://tutele.lat:8080/live/Armando12/Armando12/94.m3u
+http://go.iptvhn.net:25461/5470/54702022/1271
 #EXTINF:-1 tvg-id="TierraMiaTV.ar" tvg-logo="https://radiosargentina.com.ar/png/VITIEMIA.png" group-title="Variedades",TIERRAMIA TV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTIERRAMIA_
 #EXTINF:-1 xm-ott="{ID}" tvg-id="Canal.Sun.Channel.ar" tvg-name="AR | SUN CHANNEL" tvg-logo="https://cdn.mitvstatic.com/channels/co_sun-channel_m.png" group-title="Variedades",SUN CHANNEL
@@ -62,25 +62,25 @@ https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-GENTV.png" group-title="Variedades",GEN TV 
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__15.4GENTV_____
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIUNIVIS.png" group-title="Variedades",Univision 
-https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__34.1UNIVISIONL
+
 #EXTINF:-1 tvg-id="SomosAmba.ar" tvg-name="IN" tvg-logo="http://www.radiosargentina.com.ar/png/VI-2GCHU.png" group-title="Variedades",SOMOS LP
 https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA_____CSOMOSLAPAM
 #EXTINF:-1 tvg-id="ViajarTV.ar" tvg-chno="40" tvg-logo="http://www.radiosargentina.com.ar/png/VIVIAJAR.png",group-title="Variedades",VIAJAR TV
 
 #EXTINF:-1 tvg-id="[CHATV].Chacra.TV.uy" tvg-logo="https://digitaltv.prensariozone.com/wp-content/uploads/2021/05/Chacra_TV_logo.jpg" group-title="Variedades", CHACRA TV
-https://deluxe-tv.vip:443/live/Bzjuliosa1123/2023JSaGreDo/1241618.ts
+https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
 #EXTINF:-1 tvg-id="[RURAL].Canal.Rural.uy" tvg-logo="https://i.imgur.com/NgIBbPX.png" group-title="Variedades",CANAL RURAL
 http://falcon-sa.xyz:80/5987441942/3275942594/748336
 #EXTINF:-1 tvg-id="" tvg-name="FASHI0N TV " tvg-logo="http://www.rt-a.com/67/fotos/ftv_26.gif" group-title="Variedades",FASHION TV 
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFASHIONTV_
 #EXTINF:-1 tvg-id="Canal.Las.Estrellas.(Argentina).ar" tvg-name="LAS ESTRELLAS" tvg-logo="https://i.ibb.co/vcHMB8F/ESTRE.png" group-title="Variedades",LAS ESTRELLAS
-http://tutele.lat:8080/live/Armando12/Armando12/263287.m3u
+http://daleplaytv.vip/live/9C00D37FA7E3/D37FA7E39C00/450948.m3u
 #EXTINF:-1 tvg-id="KZO.ar" tvg-chno="45" tvg-logo="http://www.radiosargentina.com.ar/png/VI---KZO.png" group-title="Variedades",KZO ENTERTAINMENT
 
 #EXTINF:-1 tvg-id="" tvg-name="CULTURA | WOBI FHD" tvg-logo="https://i.ibb.co/T0jFRC4/6265170-640x640.png" group-title="Variedades",WOBI
 https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1621763.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="azclic.mx" tvg-name="MX | AZ CLIC!" tvg-logo="https://cdn.storage.foromedios.com/gallery/category_2/large.gallery_1163_2_713.png.6233c23c5664a6eec0044cb18d87515f.png" group-title="Variedades",CLIC!
-http://tutele.lat:8080/live/Armando12/Armando12/391439.m3u
+http://daleplaytv.vip/live/9C00D37FA7E3/D37FA7E39C00/450977.m3u
 #EXTINF:-1 tvg-id="CanalA.ar" tvg-name="Canal a" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/59/Canal_%28%C3%A1%29_1999.svg/revision/latest/scale-to-width-down/200?cb=20251004032504" group-title="Variedades",CANAL A+
 
 #EXTINF:-1 tvg-id="The.Weather.Channel.HD.us2" tvg-name="THE WEATHER CHANNEL" tvg-logo="https://i.ibb.co/Xyk9JsC/dsd.png" group-title="Variedades",THE WEATHER CHANNEL
@@ -112,15 +112,15 @@ http://daleplaytv.vip/live/9C00D37FA6D8/D37FA6D89C00/306176.m3u
 #EXTINF:-1 tvg-chno="109" tvg-id="ElGarage.ar" tvg-name="EL GARAGE" tvg-logo="https://www.movistar.com.ar/documents/10180/92712757/elgarage.png" group-title="Deportes" radio="false" catchup="vod",EL GARAGE
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CGARAGETV__
 #EXTINF:-1 tvg-chno="110" tvg-id="GolfChannel.ar" tvg-name="GOLF CHANNEL" tvg-logo="https://television.com.ar/wp-content/uploads/legacy/2016/GOLFCHANNEL.jpg" group-title="Deportes" radio="false" catchup="vod",GOLF CHANNEL 
-http://tutele.lat:8080/live/Aldo2025/Aldo2025/1321.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/360923.m3u
 #EXTINF:-1 tvg-chno="111" tvg-id="NBATV.ar" tvg-name="NBA TV" group-title="Deportes" radio="false" catchup="vod",NBA TV
-http://tutele.lat:8080/live/Aldo2025/Aldo2025/505550.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/616706.m3u
 #EXTINF:-1 tvg-id="" tvg-name="DEPORTES | TENNIS CHANEL " tvg-logo="http://redworld.pro:8880/images/74d04d280b936817eb8146241d8521c9.png" group-title="Deportes",TENNIS CHANEL 
 https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1719313.ts
 #EXTINF:-1 tvg-chno="112" tvg-id="Canal.Discovery.Turbo.(Latinoamérica).ar" tvg-name="DISC TURBO" tvg-logo="https://telecentro.com.ar/img/cm/channels/discoveryturbo@2x.png" group-title="Deportes" radio="false" catchup="vod",DISCOVERY TURBO
 http://starlatino.tv:8880/Gx9926829/UuZE8WEdKvmZ/318611
 #EXTINF:-1 tvg-chno="113" tvg-id="PXSports.ar" tvg-name="PX SPORTS" tvg-logo="https://www.movistar.com.ar/documents/10180/92712757/PX-Sports.png" group-title="Deportes" radio="false" catchup="vod",PX SPORTS
-http://31.43.191.142:8080/3351780994609/e4283413b5f8/10098
+¡http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/360925.m3u
 #EXTINF:-1 tvg-id="DSPORTS.(ARG).dtvsp" tvg-name="DSPORTS 1 ARG" tvg-logo="https://www.movistar.com.ar/documents/10180/92712757/lg-dsports.png" group-title="Deportes",DSPORTS 1 ARG
 https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1241682.ts
 #EXTINF:-1 tvg-id="DSPORTS.2.HD.dtvsp" tvg-name="DSPORTS 2 ARG" tvg-logo="https://www.movistar.com.ar/documents/10180/92712757/lg-dsports2.png" group-title="Deportes",DSPORTS 2 ARG
@@ -134,35 +134,35 @@ https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbX
 #EXTINF:-1 tvg-id="RakutenTV-UK_fifa-plus-uk-live-new" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2357f3b-12c7-4b37-9c21-8029da9c31fb.png" group-title="Deportes",FIFA+
 https://49f2b747.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB17&ads.content_genre=sports&ads.content_livestream=0&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_type=web&ads.device_year=1970&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.prodq=1&ads.rating=0&ads.rtv_content_id=6133&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=a592a2da-7998-485e-b356-937d2e2c4399&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=1781
 #EXTINF:-1 tvg-chno="200" tvg-id="Canal.Pakapaka.ar" tvg-name="PAKAPAKA" group-title="Infantiles" radio="false" catchup="vod",PAKA PAKA
-http://tutele.lat:8080/live/Armando12/Armando12/520.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/352333.m3u
 #EXTINF:-1 tvg-chno="201" tvg-id="Canal.Disney.Junior.(Argentina).ar" tvg-name="DISNEY" tvg-logo="https://telecentro.com.ar/img/cm/channels/disneychannel@2x.png" group-title="Infantiles" radio="false" catchup="vod",DISNEY CHANNEL 
-http://tutele.lat:8080/live/Armando12/Armando12/260521.m3
+http://45.185.163.75:8000/play/a016/index.m3u8
 #EXTINF:-1 tvg-chno="202" tvg-id="Nickelodeon.ar" tvg-name="NICKELODEON" group-title="Infantiles" radio="false" catchup="vod",NICKELODEON
-http://tutele.lat:8080/live/Armando12/Armando12/260603.m3u
+http://planettvweb.com:8091/FabioG/German167/11755
 #EXTINF:-1 tvg-id="NickMusic.ar" tvg-name="NICKMUSIC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVjKxxwjpC-ITNwW2VRXHO4y3ceTYowFQflQ&s" group-title="Infantiles",NICKMUSIC
 http://elpapanatas.space:8080/Arturo2025k/azPXknaH2Dpw/1379
 #EXTINF:-1 tvg-chno="203" tvg-id="Canal.Cartoon.Network.(Argentina).ar" tvg-name="CARTOON NETWORK" group-title="Infantiles" radio="false" catchup="vod",CARTOON NETWORK
-http://tutele.lat:8080/live/Armando12/Armando12/289419.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/616481.m3u
 #EXTINF:-1 tvg-chno="204" tvg-id="" tvg-name="DREAMWORKS" group-title="Infantiles" tvg-logo="https://i.postimg.cc/h437r7q9/Dream-Works-Channel-Logo-svg.png" radio="false" catchup="vod",DREAMWORKS
-http://daleplay.vip:8080/live/Taboadak0998/KleverT0876/609118.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/616505.m3u
 #EXTINF:-1 tvg-chno="205" tvg-id="Canal.Discovery.Kids.(Argentina).ar" tvg-name="DISCOVERY KIDS" tvg-logo="https://telecentro.com.ar/img/cm/channels/discoverykids.png" group-title="Infantiles" radio="false" catchup="vod",DISCOVERY KIDS
-http://tutele.lat:8080/live/Armando12/Armando12/289418.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/616497.m3u
 #EXTINF:-1 tvg-chno="206" tvg-id="Canal.Cartoonito.(Argentina).ar" tvg-name="CARTOONITO" group-title="Infantiles" radio="false" catchup="vod",CARTOONITO
-http://tutele.lat:8080/live/Armando12/Armando12/301437.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/616482.m3u
 #EXTINF:-1 tvg-chno="207" tvg-id="DisneyJunior.ar" tvg-name="DISNEY JR" tvg-logo="https://telecentro.com.ar/img/cm/channels/disneyjunior@2x.png" group-title="Infantiles" radio="false" catchup="vod",DISNEY JR
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-chno="208" tvg-id="Canal.Baby.TV.(Latinoamérica).ar" tvg-name="BABY TV" group-title="Infantiles" radio="false" catchup="vod",BABY TV
-http://tutele.lat:8080/live/Armando12/Armando12/260533.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/132689.m3u
 #EXTINF:-1 tvg-chno="209" tvg-id="Canal.Tooncast.ar" tvg-name="TOONCAST" group-title="Infantiles" radio="false" catchup="vod",TOONCAST
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1 tvg-chno="210" tvg-id="NickJr.ar" tvg-name="NICK JR." tvg-logo="https://www.movistar.com.ar/documents/10180/92712757/nickjr.png" group-title="Infantiles" radio="false" catchup="vod",NICK JR.
-http://tutele.lat:8080/live/Armando12/Armando12/260544.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/132696.m3u
 #EXTINF:-1,tvg-id="Canal.TeenNick.cl" tvg-chno="211" group-title="Infantiles" tvg-logo="https://www.movistar.com.ar/documents/10180/92712757/nickjr.png", TEEN NICK
-http://tutele.lat:8080/live/Armando12/Armando12/301436.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/399414.m3u
 #EXTINF:-1 tvg-chno="212 tvg-id="PlimPlim.ar" tvg-name="AR | Plim Plim TV" tvg-logo="https://cablego.com.pe/cache/logos256/PLIMPLIM.png" group-title="Infantiles" ,PLIM PLIM TV
 http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-chno="223 "tvg-id="Canal.BabyFirst.TV.mx" tvg-name="USA | BabyFirst" tvg-logo="https://static.wikia.nocookie.net/babyfirsttv/images/5/56/BabyFirst_Logo_2019.png/revision/latest?cb=20220912114022" group-title="Infantiles", BABY FIRST
-http://tutele.lat:8080/live/Armando12/Armando12/151.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/616466.m3u
 #EXTINF:-1 tvg-chno="300" tvg-id="CineAr.ar" tvg-name="CINE.AR" group-title="Peliculas y Series" tvg-logo="https://telecentro.com.ar/img/cm/channels/cinear@2x.png" radio="false" catchup="vod",CINE.AR
 http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-id="Volver.ar" tvg-chno="303" tvg-logo="https://telecentro.com.ar/img/cm/channels/volver@2x.png" tvg-group="Peliculas y Series", VOLVER 
@@ -182,7 +182,7 @@ http://vivaelbetis.neospaxy.top:8080/2541773393843/f2d0a2797591/52473
 #EXTINF:-1 tvg-id="Atreseries.ar" tvg-name="ATRESERIES" tvg-logo="https://i.postimg.cc/g2bcCZnW/1024px-Atreseries-2020-logo-svg.png" group-title="Peliculas y Series",ATRESERIES 
 http://daleplay.vip:8080/live/Taboadak0998/KleverT0876/110058.m3u
 #EXTINF:-1 tvg-id="Canal.Cinema.mx" tvg-name="CINEMA" tvg-logohttp://daleplay.vip:8080/live/Taboadak0998/KleverT0876/110058.m3u="https://i.ibb.co/L0KQK4J/ciensa.png" group-title="Peliculas y Series",CINEMA
-http://tutele.lat:8080/live/Armando12/Armando12/119.ts
+
 #EXTINF:-1 tvg-id="CineLatino.ar" tvg-name="CINE LATINO " tvg-logo="https://i.ibb.co/GPFShhQ/Cine-Latino-logo-svg.png" group-title="Peliculas y Series",CINE LATINO 
 https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1595495.ts
 #EXTINF:-1 tvg-id="Canal.Cinecanal.(Argentina).ar" tvg-name="CINECANAL " tvg-logo="https://telecentro.com.ar/img/cm/channels/cinecanal@2x.png" group-title="Peliculas y Series",CINECANAL 
@@ -194,7 +194,7 @@ http://elpapanatas.space:8080/Arturo2025k/azPXknaH2Dpw/143507
 #EXTINF:-1 tvg-id="Canal.Europa.Europa.ar" tvg-name="EUROPA EUROPA " tvg-logo="https://telecentro.com.ar/img/cm/channels/europaeuropa@2x.png" group-title="Peliculas y Series",EUROPA EUROPA 
 http://vivaelbetis.neospaxy.top:8080/2541773393843/f2d0a2797591/52526
 #EXTINF:-1 tvg-id="" tvg-name="FX HD (DTV)" tvg-logo="https://telecentro.com.ar/img/cm/channels/fx@2x.png" group-title="Peliculas y Series",FX 
-http://tutele.lat:8080/live/Armando12/Armando12/260561.m3u
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/1275.m3u
 #EXTINF:-1 tvg-id="" tvg-name="ARG: FX" tvg-logo="https://docdog.top/logo/countries//argentina/fx-ar.png" group-title="Variedades",FX 2
 http://daleplay.vip:8080/live/Taboadak0998/KleverT0876/1276.m3u
 #EXTINF:-1 tvg-id="" tvg-name="FMH Movies Opcion 1 HD" tvg-logo="https://hsnetworks.com.co/marketing/wp-content/uploads/2025/11/descarga-34.png" group-title="Peliculas y Series",FMH Movies 
@@ -208,15 +208,15 @@ https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1595475.ts
 #EXTINF:-1 tvg-id="Canal.Golden.Premier.mx" tvg-name="GOLDEN PREMIER HD" tvg-logo="https://i.ibb.co/6b9LCMq/GOLDENPRIMNIERS.png" group-title="Peliculas y Series",GOLDEN PREMIER 
 https://fentoplay2.com:443/live/pXKTerpJmKQ5/FrGezF9MnAAW/1595479.ts
 #EXTINF:-1 tvg-id="Canal.HBO.(Argentina).ar" tvg-name="HBO HD (DTV)" tvg-logo="https://telecentro.com.ar/img/cm/channels/hbohd@2x.png" group-title="Peliculas y Series",HBO 
-http://tutele.lat:8080/live/Armando12/Armando12/260557.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/54.m3u
 #EXTINF:-1 tvg-id="HBO2.ar" tvg-name="HBO 2 HD" tvg-logo="https://telecentro.com.ar/img/cm/channels/hbo2@2x.png" group-title="Peliculas y Series",HBO 2 
-http://tutele.lat:8080/live/Armando12/Armando12/1473.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/435988.m3u
 #EXTINF:-1 tvg-id="Canal.HBO.Family.Latinoamérica.ar" tvg-name="HBO FAMILY" tvg-logo="https://telecentro.com.ar/img/cm/channels/hbofamilyhd.png" group-title="Peliculas y Series",HBO FAMILY
-http://tutele.lat:8080/live/Armando12/Armando12/260554.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/52.m3u
 #EXTINF:-1 tvg-id="HBOPlus.ar" tvg-name="HBO PLUS HD" tvg-logo="https://telecentro.com.ar/img/cm/channels/hboplus@2x.png" group-title="Peliculas y Series",HBO PLUS 
-http://tutele.lat:8080/live/Armando12/Armando12/260600.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/50.m3u
 #EXTINF:-1 tvg-id="Canal.HBO.Signature.Latinoamérica.ar" tvg-name="HBO SIGNATURE HD" tvg-logo="https://telecentro.com.ar/img/cm/channels/hbosignaturehd@2x.png" group-title="Peliculas y Series",HBO SIGNATURE
-http://tutele.lat:8080/live/Armando12/Armando12/260555.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/46.m3u
 #EXTINF:-1 tvg-id="MULTIPREMIER" tvg-name="MULTIPREMIER HD" tvg-logo="https://i.ibb.co/qWxHGjC/MULTIPRE2.png" group-title="Peliculas y Series",MULTIPREMIER 
 http://antorcha36.co:2052/live/maxva293/totaltv140/36354.m3u8
 #EXTINF:-1 tvg-id="[PARAMNT].Paramount.Network.uy" tvg-name="PARAMOUNT CHANNEL FHD" tvg-logo="https://i.ibb.co/wr5LRY4/PARAMOUNT.png" group-title="Peliculas y Series",PARAMOUNT CHANNEL 
@@ -258,9 +258,9 @@ http://tutele.lat:8080/live/Armando12/Armando12/278167.ts
 #EXTINF:-1 tvg-id="Canal.Universal.Premiere.mx" tvg-name="UNIVERSAL PREMIERE " tvg-logo="https://telecentro.com.ar/img/cm/channels/Universal%20Premiere%20128%20ok.png" group-title="Peliculas y Series",UNIVERSAL PREMIERE 
 http://tutele.lat:8080/live/Armando12/Armando12/278171.ts
 #EXTINF:-1 tvg-id="Canal.HBO.Pop.ar" tvg-name="HBO POP " tvg-logo="https://telecentro.com.ar/img/cm/channels/maxup@2x.png" group-title="Peliculas y Series",HBO POP 
-http://tutele.lat:8080/live/Armando12/Armando12/139.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/1243.m3u
 #EXTINF:-1 tvg-id="Canal.HBO.Mundi.ar" tvg-name="HBO MUNDI  " tvg-logo="https://telecentro.com.ar/img/cm/channels/hbomundi.png" group-title="Peliculas y Series",HBO MUNDI  
-http://tutele.lat:8080/live/Armando12/Armando12/137.ts
+http://daleplay.vip:8080/live/zbeder24/8xtpz89VWT/53939.m3u
 #EXTINF:-1 tvg-id="Canal.HBO.Xtreme.ar" tvg-name="HBO XTREME" tvg-logo="https://telecentro.com.ar/img/cm/channels/maxprime@2x.png" group-title="Peliculas y Series",HBO XTREME
 http://tutele.lat:8080/live/Armando12/Armando12/1464.ts
 #EXTINF:-1 tvg-id="MCINLA" tvg-name="Multicinema" tvg-logo="https://i.ibb.co/921VFpp/multicinema.png" group-title="Peliculas y Series",MULTICINEMA
